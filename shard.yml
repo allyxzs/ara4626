@@ -1,0 +1,10 @@
+name: ara4626
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Maker Woodworking Organizer — maker woodworking organizer with cards, collections, records and shared responsibilities (ARA 4626, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4626:
+    main: src/main.cr
